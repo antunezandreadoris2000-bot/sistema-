@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SolucionaYA - Inicio</title>
+  <style>
+    /* Reset y estilos básicos */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+    
+    header {
+      background-color: #044d7e;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    
+    header img {
+      width: 150px;
+      display: block;
+      margin: 0 auto;
+    }
+    
+    header h1 {
+      margin-top: 10px;
+      font-size: 36px;
+    }
+    
+    nav {
+      background-color: #104d5f;
+      padding: 15px;
+      text-align: center;
+    }
+  
+    nav a {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      background: #11d0d6;
+      padding: 12px 20px;
+      margin: 0 10px;
+      border-radius: 5px;
+      font-size: 18px;
+      transition: background 0.3s ease;
+    }
+    
+    nav a:hover {
+      background: #22b2c5;
+    }
+    
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(239, 240, 241, 0.1);
+    }
+    
+    .container h2 {
+      margin-bottom: 15px;
+      color: #007bff;
+      text-align: center;
+    }
+    
+    .container p {
+      font-size: 18px;
+      line-height: 1.5;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+    
+    .extra-links {
+      text-align: center;
+      margin-top: 20px;
+    }
+    
+    .extra-links a {
+      color: #007bff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    
+    .extra-links a:hover {
+      text-decoration: underline;
+    }
+    
+    footer {
+      background: #007bff;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="WhatsApp Image 2025-05-20 at 8.29.30 AM.jpeg" alt="Logo de la Empresa">
+    <h1>SolucionaYA</h1>
+  </header>
+  
+  <nav>
+    <a href="registro.php">Registro</a>
+    <a href="acceso.php">Acceso</a>
+    <a href="login.php">Iniciar Sesión</a>
+    <!-- Botón Contactar Soporte -->
+                <a href="mailto:dorisantunez52@gmail.com" class="action-button support-button">
+                    <i class="fas fa-envelope button-icon"></i>Contactar Soporte
+                </a>
+                <p class="action-description">Soporte técnico vía correo.</p>
+  </nav>
+  
+  <div class="container">
+    <h2>Bienvenidos a SolucionaYA</h2>
+    <p>
+      En SolucionaYA nos dedicamos a ofrecer soluciones de [servicios o productos]. 
+      Navega por nuestro sitio para registrarte, solicitar acceso, iniciar sesión o contactarnos 
+      para obtener más información. También te invitamos a conocer más sobre nosotros, nuestros 
+      servicios y a ver las opiniones de nuestros clientes.
+    </p>
+    <div class="extra-links">
+      <a href="acerca-de.php">Acerca de Nosotros</a>
+      <a href="servicios.php">Servicios</a>
+      <a href="ayuda.php">Ayuda</a>
+    </div>
+  </div>
+  
+  <footer>
+    &copy; <?php echo date("Y"); ?> Nombre de la Empresa. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
